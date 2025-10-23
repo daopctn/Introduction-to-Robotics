@@ -1,4 +1,24 @@
-Programing exercises/.vscode/settings.json
-Programing exercises/.vscode/tasks.json
-Programing exercises/Chapter 2/Ex1/main.exe
-Programing exercises/Chapter 2/Ex2/main.exe
+# VS Code settings
+.vscode/
+
+# Compiled executables
+*.exe
+*.out
+*.app
+
+# Object files
+*.o
+*.obj
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Compiled Static libraries
+*.a
+*.lib
+
+# Debug files
+*.dSYM/
+*.pdb
